@@ -39,3 +39,74 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Local database and uploaded documents
+backend/*.db
+backend/uploads/
+backend/.venv/
+__pycache__/
+*.pyc
+# CloudVault Python environment
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Private documents and databases
+backend/uploads/
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+backend/*.db-journal
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Application logs
+*.log
+backend/logs/
+
+# Python testing cache
+.pytest_cache/
+.coverage
+# Python virtual environment
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Private uploaded documents
+backend/uploads/
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and credentials
+*.log
+*.pem
+*.key
+
+# Dependencies and build files
+node_modules/
+.next/
+out/
+
+# Testing
+.pytest_cache/
+.coverage
+# Testing
+.pytest_cache/
+.coverage
